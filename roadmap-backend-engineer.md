@@ -1,4 +1,4 @@
-# 🐢 Roadmap Backend Engineer — Dimas Brotowali
+# Roadmap Backend Engineer
 
 > "I may be slow, but I never stop crawling forward"
 
@@ -10,21 +10,21 @@ Kalau semua fase ini selesai + ada portofolio yang solid, secara kompetensi kamu
 
 ## Fase 0 — Fondasi (kamu sudah lumayan kuat di sini ✅)
 Ini cek ulang aja, bukan hal baru buatmu:
-- [ ] Algoritma & struktur data dasar (array, linked list, stack, queue, hashmap, tree dasar)
-- [ ] Kompleksitas Big-O (biar ngerti kenapa query N+1 itu dosa besar)
-- [ ] Git & GitHub workflow (branching, PR, merge conflict) — kamu sudah biasa pakai ini
-- [ ] Paham konsep OOP & prinsip dasar SOLID
+- [x] Algoritma & struktur data dasar (array, linked list, stack, queue, hashmap, tree dasar)
+- [x] Kompleksitas Big-O (biar ngerti kenapa query N+1 itu dosa besar)
+- [x] Git & GitHub workflow (branching, PR, merge conflict) — kamu sudah biasa pakai ini
+- [x] Paham konsep OOP & prinsip dasar SOLID
 
 ---
 
 ## Fase 1 — HTTP & REST API Mastery
 Inti dari kerjaan backend sehari-hari.
-- [ ] Cara kerja HTTP: method, status code, header, cookie, session
-- [ ] Prinsip desain REST API yang benar (resource naming, versioning, pagination, filtering, sorting)
-- [ ] Request validation & error handling yang konsisten (standard error response format)
-- [ ] API Documentation pakai OpenAPI/Swagger
-- [ ] Rate limiting & idempotency dasar
-- [ ] **Latihan:** refactor Order Tracker kamu supaya endpoint-nya rapi sesuai standar REST + kasih dokumentasi Swagger
+- [x] Cara kerja HTTP: method, status code, header, cookie, session
+- [x] Prinsip desain REST API yang benar (resource naming, versioning, pagination, filtering, sorting)
+- [x] Request validation & error handling yang konsisten (standard error response format)
+- [x] API Documentation pakai OpenAPI/Swagger
+- [x] Rate limiting & idempotency dasar
+- [x] **Latihan:** refactor Order Tracker kamu supaya endpoint-nya rapi sesuai standar REST + kasih dokumentasi Swagger
 
 ---
 
@@ -127,17 +127,4 @@ Ini fase "pembuktian" — teori doang gak cukup buat lamar kerja.
 
 ---
 
-## 🎯 Definisi "Siap Kerja Backend"
-Kamu bisa bilang siap kalau:
-1. Bisa bikin REST API dari nol dengan arsitektur rapi, auth, dan testing
-2. Paham database sampai level optimasi, bukan cuma CRUD
-3. Bisa deploy aplikasi sendiri (Docker + CI/CD) tanpa bantuan orang lain
-4. Punya minimal 2 project backend serius yang bisa didemoin ke interviewer
-5. Bisa jawab pertanyaan system design level junior dengan percaya diri
 
----
-
-## Estimasi Waktu
-Realistis untuk kamu yang kuliah + freelance sambil jalan: **6–9 bulan** kalau konsisten (bukan ngebut). Sesuai motto kamu — pelan tapi jangan berhenti. 🐢
-
-Saran urutan prioritas kalau waktu terbatas: **Fase 1 → 2 → 3 → 5 → 4 → 8**, baru lanjut ke sisanya. Itu kombinasi yang paling langsung berdampak ke "kelayakan kerja".
